@@ -1,0 +1,331 @@
+{
+ "MHT-CET": {
+  "physics": {
+   "11": [
+    "Motion in a Plane",
+    "Laws of Motion",
+    "Gravitation",
+    "Thermal Properties of Matter",
+    "Sound",
+    "Optics",
+    "Electrostatics",
+    "Semiconductors",
+    "Error Analysis"
+   ],
+   "12": [
+    "Rotational Dynamics",
+    "Mechanical Properties of Fluids",
+    "Kinetic Theory of Gases and Radiation",
+    "Thermodynamics",
+    "Oscillations",
+    "Superposition of Waves",
+    "Wave Optics",
+    "Electrostatics",
+    "Current Electricity",
+    "Magnetic Field Due to Electric Current",
+    "Magnetic Materials",
+    "Electromagnetic Induction",
+    "AC Circuits",
+    "Dual Nature of Radiation and Matter",
+    "Structure of Atom and Nucleus",
+    "Semiconductor Devices"
+   ]
+  },
+  "chemistry": {
+   "11": [
+    "Some Basic Concepts of Chemistry",
+    "Structure of Atom",
+    "Chemical Bonding",
+    "Redox Reactions",
+    "Elements of Group 1 and 2",
+    "States of Matter",
+    "Adsorption and Colloids",
+    "Basic Principles of Organic Chemistry",
+    "Hydrocarbons"
+   ],
+   "12": [
+    "Solid State",
+    "Solutions",
+    "Ionic Equilibria",
+    "Chemical Thermodynamics",
+    "Electrochemistry",
+    "Chemical Kinetics",
+    "Elements of Group 16, 17 and 18",
+    "Transition and Inner Transition Elements",
+    "Coordination Compounds",
+    "Halogen Derivatives",
+    "Alcohols, Phenols and Ethers",
+    "Aldehydes, Ketones and Carboxylic Acids",
+    "Amines",
+    "Biomolecules",
+    "Introduction to Polymer Chemistry",
+    "Green Chemistry and Nanochemistry"
+   ]
+  },
+  "maths": {
+   "11": [
+    "Trigonometry 2",
+    "Straight Line",
+    "Circle",
+    "Probability",
+    "Complex Numbers",
+    "Permutations and Combinations",
+    "Functions",
+    "Limits",
+    "Continuity"
+   ],
+   "12": [
+    "Mathematical Logic",
+    "Matrices",
+    "Trigonometric Functions",
+    "Pair of Straight Lines",
+    "Vectors",
+    "Line and Plane",
+    "Linear Programming",
+    "Differentiation",
+    "Applications of Derivatives",
+    "Indefinite Integration",
+    "Definite Integration",
+    "Application of Definite Integration",
+    "Differential Equations",
+    "Probability Distribution",
+    "Binomial Distribution"
+   ]
+  },
+  "biology": {
+   "11": [
+    "Biomolecules",
+    "Respiration and Energy Transfer",
+    "Human Nutrition",
+    "Excretion and Osmoregulation"
+   ],
+   "12": [
+    "Reproduction in Lower and Higher Plants",
+    "Reproduction in Lower and Higher Animals",
+    "Inheritance and Variation",
+    "Molecular Basis of Inheritance",
+    "Origin and Evolution of Life",
+    "Plant Water Relations",
+    "Plant Growth and Mineral Nutrition",
+    "Respiration and Circulation",
+    "Control and Coordination",
+    "Human Health and Disease",
+    "Enhancement of Food Production",
+    "Biotechnology",
+    "Organisms and Populations",
+    "Ecosystems and Energy Flow",
+    "Biodiversity Conservation and Environmental Management"
+   ]
+  }
+ },
+ "JEE": {
+  "physics": {
+   "11": [
+    "Physical World and Measurement",
+    "Motion in a Straight Line",
+    "Motion in a Plane",
+    "Laws of Motion",
+    "Work Energy and Power",
+    "Gravitation",
+    "Properties of Bulk Matter",
+    "Thermodynamics",
+    "Behaviour of Perfect Gas and Kinetic Theory",
+    "Oscillations",
+    "Waves"
+   ],
+   "12": [
+    "Electrostatics",
+    "Current Electricity",
+    "Magnetic Effects of Current and Magnetism",
+    "Electromagnetic Induction",
+    "Alternating Currents",
+    "Semiconductor Electronics",
+    "Communication Systems",
+    "Ray Optics",
+    "Wave Optics",
+    "Dual Nature of Matter and Radiation",
+    "Atoms",
+    "Nuclei"
+   ]
+  },
+  "chemistry": {
+   "11": [
+    "Some Basic Concepts of Chemistry",
+    "Structure of Atom",
+    "Classification of Elements and Periodicity in Properties",
+    "Chemical Bonding and Molecular Structure",
+    "States of Matter: Gases and Liquids",
+    "Thermodynamics",
+    "Equilibrium",
+    "Redox Reactions",
+    "Hydrogen",
+    "s-Block Element",
+    "Some p-Block Elements",
+    "Organic Chemistry: Some Basic Principles and Techniques",
+    "Hydrocarbons",
+    "Environmental Chemistry"
+   ],
+   "12": [
+    "Solid State",
+    "Solutions",
+    "Electrochemistry",
+    "Chemical Kinetics",
+    "Surface Chemistry",
+    "General Principles and Processes of Isolation of Elements",
+    "p-Block Elements",
+    "d and f Block Elements",
+    "Coordination Compounds",
+    "Haloalkanes and Haloarenes",
+    "Alcohols, Phenols and Ethers",
+    "Aldehydes, Ketones and Carboxylic Acids",
+    "Organic Compounds Containing Nitrogen",
+    "Biomolecules",
+    "Polymers",
+    "Chemistry in Everyday Life"
+   ]
+  },
+  "maths": {
+   "11": [
+    "Sets",
+    "Relations and Functions",
+    "Complex Numbers and Quadratic Equations",
+    "Permutations and Combinations",
+    "Principle of Mathematical Induction",
+    "Binomial Theorem",
+    "Sequences and Series",
+    "Statistics",
+    "Probability",
+    "Trigonometric Functions",
+    "Trigonometric Functions 1",
+    "Limits"
+   ],
+   "12": [
+    "Matrices",
+    "Mathematical Logic",
+    "Coordinate Geometry",
+    "Continuity",
+    "Limits and Derivatives",
+    "Integration",
+    "Definite Integration",
+    "Application of Definite Integrals",
+    "Differential Equations",
+    "3 Dimensional Geometry",
+    "Vector",
+    "Applications of Derivatives",
+    "Straight Line",
+    "Conic Section"
+   ]
+  }
+ },
+ "NEET": {
+  "physics": {
+   "11": [
+    "Physical World and Measurement",
+    "Motion in a Straight Line",
+    "Motion in a Plane",
+    "Laws of Motion",
+    "Work Energy and Power",
+    "Gravitation",
+    "Properties of Bulk Matter",
+    "Thermodynamics",
+    "Behaviour of Perfect Gas and Kinetic Theory",
+    "Oscillations",
+    "Waves"
+   ],
+   "12": [
+    "Electrostatics",
+    "Current Electricity",
+    "Magnetic Effects of Current and Magnetism",
+    "Electromagnetic Induction",
+    "Alternating Currents",
+    "Semiconductor Electronics",
+    "Communication Systems",
+    "Ray Optics",
+    "Wave Optics",
+    "Dual Nature of Matter and Radiation",
+    "Atoms",
+    "Nuclei"
+   ]
+  },
+  "chemistry": {
+   "11": [
+    "Some Basic Concepts of Chemistry",
+    "Structure of Atom",
+    "Classification of Elements and Periodicity in Properties",
+    "Chemical Bonding and Molecular Structure",
+    "States of Matter: Gases and Liquids",
+    "Thermodynamics",
+    "Equilibrium",
+    "Redox Reactions",
+    "Hydrogen",
+    "s-Block Element",
+    "Some p-Block Elements",
+    "Organic Chemistry: Some Basic Principles and Techniques",
+    "Hydrocarbons",
+    "Environmental Chemistry"
+   ],
+   "12": [
+    "Solid State",
+    "Solutions",
+    "Electrochemistry",
+    "Chemical Kinetics",
+    "Surface Chemistry",
+    "General Principles and Processes of Isolation of Elements",
+    "p-Block Elements",
+    "d and f Block Elements",
+    "Coordination Compounds",
+    "Haloalkanes and Haloarenes",
+    "Alcohols, Phenols and Ethers",
+    "Aldehydes, Ketones and Carboxylic Acids",
+    "Organic Compounds Containing Nitrogen",
+    "Biomolecules",
+    "Polymers",
+    "Chemistry in Everyday Life"
+   ]
+  },
+  "biology": {
+   "11": [
+    "The Living World",
+    "Biological Classification",
+    "Plant Kingdom",
+    "Animal Kingdom",
+    "Morphology of Flowering Plants",
+    "Anatomy of Flowering Plants",
+    "Structural Organisation in Animals",
+    "Cell: The Unit of Life",
+    "Biomolecules",
+    "Cell Cycle and Cell Division",
+    "Transport in Plants",
+    "Mineral Nutrition",
+    "Photosynthesis in Higher Plants",
+    "Respiration in Plants",
+    "Plant Growth and Development",
+    "Digestion and Absorption",
+    "Breathing and Exchange of Gases",
+    "Body Fluids and Circulation",
+    "Excretory Products and Their Elimination",
+    "Locomotion and Movement",
+    "Neural Control and Coordination",
+    "Chemical Coordination and Integration"
+   ],
+   "12": [
+    "Reproduction in Organisms",
+    "Sexual Reproduction in Flowering Plants",
+    "Human Reproduction",
+    "Reproductive Health",
+    "Principles of Inheritance and Variation",
+    "Molecular Basis of Inheritance",
+    "Evolution",
+    "Human Health and Diseases",
+    "Strategies for Enhancement in Food Production",
+    "Microbes in Human Welfare",
+    "Biotechnology: Principles and Processes",
+    "Biotechnology and its Applications",
+    "Organisms and Populations",
+    "Ecosystem",
+    "Biodiversity and its Conservation",
+    "Environmental Issues"
+   ]
+  }
+ }
+}
